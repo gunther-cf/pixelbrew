@@ -81,7 +81,8 @@ function runSetupCommands() {
     "bun add @react-three/fiber@^8.16.8",
     "bun add @react-three/drei@^9.105.6",
     "bun add three@^0.164.1",
-    "bun add @types/three@^0.164.0"
+    "bun add @types/three@^0.164.0",
+    "bun install three @react-three/fiber @react-three/drei"
 ];
     
     if (commands.length === 0) {
