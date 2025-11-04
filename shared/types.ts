@@ -11,7 +11,7 @@ export interface Region {
   coordinates: [number, number, number];
 }
 export interface Coffee {
-  id: string;
+  id:string;
   name: string;
   regionId: string;
   description: string;
@@ -19,11 +19,19 @@ export interface Coffee {
   roastLevel: RoastLevel;
   imageUrl: string;
 }
-// Future types for subsequent phases
 export interface FlavorProfile {
   id: string;
   name: string;
   description: string;
+}
+export interface QuizOption {
+  text: string;
+  flavorProfileId: string;
+}
+export interface QuizQuestion {
+  id: string;
+  text: string;
+  options: QuizOption[];
 }
 export interface BrewGuide {
   id: string;

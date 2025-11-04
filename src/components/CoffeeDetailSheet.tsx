@@ -6,8 +6,8 @@ import {
   SheetTitle,
   SheetDescription,
 } from "@/components/ui/sheet";
-import { Badge } from "@/components/ui/badge';
-import { useAppStore } from '@/pages/HomePage';
+import { Badge } from "@/components/ui/badge";
+import { useAppStore } from '@/store/appStore';
 import { COFFEES, REGIONS } from '@shared/mock-data';
 export function CoffeeDetailSheet() {
   const selectedCoffeeId = useAppStore(s => s.selectedCoffeeId);
