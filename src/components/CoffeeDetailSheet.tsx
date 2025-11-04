@@ -37,7 +37,7 @@ export function CoffeeDetailSheet() {
             </SheetHeader>
             <div className="py-6 space-y-4">
               <div className="w-full aspect-square bg-black border-2 border-neon-cyan/50 p-2">
-                <div className="w-full h-full bg-cover bg-center" style={{ backgroundImage: `url('https://placehold.co/256x256/000000/00FFFF/png?text=${coffee.name.replace(' ','+')}')`, imageRendering: 'pixelated' }} />
+                <div className="w-full h-full bg-cover bg-center" style={{ backgroundImage: `url('https://placehold.co/256x256/000000/00FFFF/png?text=${encodeURIComponent(coffee.name)}')`, imageRendering: 'pixelated' }} />
               </div>
               <p className="text-sm leading-relaxed">{coffee.description}</p>
               <div>

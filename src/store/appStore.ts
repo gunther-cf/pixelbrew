@@ -21,7 +21,7 @@ type AppState = {
   closeRecommendations: () => void;
   openBrewGuides: (guideId?: string) => void;
   closeBrewGuides: () => void;
-  selectBrewGuide: (id: string) => void;
+  selectBrewGuide: (id: string | null) => void;
 };
 export const useAppStore = create<AppState>((set, get) => ({
   selectedCoffeeId: null,
