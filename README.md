@@ -2,7 +2,7 @@
 
 An interactive, retro-themed web experience to discover global coffee varieties, find your perfect flavor profile, and learn home-brewing recipes.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/gunther-cf/pixelbrew)
 
 PixelBrew is a visually striking web application designed to take users on a nostalgic journey through the world of coffee, wrapped in a retro 90s-era interface. The core of the application is an interactive, low-poly 3D globe where users can explore coffee-growing regions. A 'Flavor Finder' quiz guides users to their ideal taste profile, and detailed pages provide tasting notes, origin stories, and brewing guides. The entire UI is a masterpiece of retro design, featuring pixelated fonts, neon colors, and CRT scanline effects.
 
@@ -86,7 +86,7 @@ This project is configured for seamless deployment to Cloudflare Workers.
 
 Alternatively, you can deploy your own version of this project with a single click.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/gunther-cf/pixelbrew)
 
 ## Contributing
 
