@@ -6,6 +6,8 @@ type AppState = {
   isSheetOpen: boolean;
   isQuizOpen: boolean;
   isRecommendationOpen: boolean;
+  isBrewGuidesOpen: boolean;
+  selectedBrewGuideId: string | null;
   quizAnswers: Record<string, string>;
   quizResults: Coffee[];
   selectCoffee: (id: string) => void;
@@ -17,12 +19,17 @@ type AppState = {
   calculateResults: () => void;
   openRecommendations: () => void;
   closeRecommendations: () => void;
+  openBrewGuides: (guideId?: string) => void;
+  closeBrewGuides: () => void;
+  selectBrewGuide: (id: string) => void;
 };
 export const useAppStore = create<AppState>((set, get) => ({
   selectedCoffeeId: null,
   isSheetOpen: false,
   isQuizOpen: false,
   isRecommendationOpen: false,
+  isBrewGuidesOpen: false,
+  selectedBrewGuideId: null,
   quizAnswers: {},
   quizResults: [],
   selectCoffee: (id) => set({ selectedCoffeeId: id, isSheetOpen: true }),
@@ -47,7 +54,7 @@ export const useAppStore = create<AppState>((set, get) => ({
     const sortedFlavors = Object.entries(flavorCounts).sort((a, b) => b[1] - a[1]);
     const topFlavor = sortedFlavors.length > 0 ? sortedFlavors[0][0] : null;
     if (topFlavor) {
-      const results = COFFEES.filter(coffee => 
+      const results = COFFEES.filter(coffee =>
         coffee.flavorNotes.some(note => note.toLowerCase().includes(topFlavor.toLowerCase()))
       );
       set({ quizResults: results.slice(0, 3) }); // Show top 3 matches
@@ -57,4 +64,10 @@ export const useAppStore = create<AppState>((set, get) => ({
   },
   openRecommendations: () => set({ isRecommendationOpen: true, isQuizOpen: false }),
   closeRecommendations: () => set({ isRecommendationOpen: false }),
+  openBrewGuides: (guideId) => set({
+    isBrewGuidesOpen: true,
+    selectedBrewGuideId: guideId || null,
+  }),
+  closeBrewGuides: () => set({ isBrewGuidesOpen: false, selectedBrewGuideId: null }),
+  selectBrewGuide: (id) => set({ selectedBrewGuideId: id }),
 }));

@@ -1,4 +1,4 @@
-import type { Region, Coffee, QuizQuestion, FlavorProfile } from './types';
+import type { Region, Coffee, QuizQuestion, FlavorProfile, BrewGuide } from './types';
 export const REGIONS: Region[] = [
   { id: 'ethiopia', name: 'Ethiopia', coordinates: [1.5, 0.15, 0.5] },
   { id: 'colombia', name: 'Colombia', coordinates: [0.5, 0.08, -1.5] },
@@ -14,6 +14,7 @@ export const COFFEES: Coffee[] = [
     flavorNotes: ['Lemon', 'Jasmine', 'Bergamot', 'Blueberry', 'Fruity'],
     roastLevel: 'light',
     imageUrl: '/pixel-art/yirgacheffe.png',
+    suggestedBrewMethods: ['pour-over', 'aeropress'],
   },
   {
     id: 'sidamo',
@@ -23,6 +24,7 @@ export const COFFEES: Coffee[] = [
     flavorNotes: ['Blueberry', 'Cane Sugar', 'Lime', 'Fruity'],
     roastLevel: 'medium',
     imageUrl: '/pixel-art/sidamo.png',
+    suggestedBrewMethods: ['pour-over', 'french-press'],
   },
   {
     id: 'supremo',
@@ -32,6 +34,7 @@ export const COFFEES: Coffee[] = [
     flavorNotes: ['Caramel', 'Chocolate', 'Cherry', 'Orange', 'Nutty'],
     roastLevel: 'medium',
     imageUrl: '/pixel-art/supremo.png',
+    suggestedBrewMethods: ['french-press', 'drip'],
   },
   {
     id: 'bourbon',
@@ -41,6 +44,7 @@ export const COFFEES: Coffee[] = [
     flavorNotes: ['Almond', 'Chocolate', 'Toffee', 'Nutty'],
     roastLevel: 'medium',
     imageUrl: '/pixel-art/bourbon.png',
+    suggestedBrewMethods: ['espresso', 'drip'],
   },
   {
     id: 'robusta',
@@ -50,6 +54,7 @@ export const COFFEES: Coffee[] = [
     flavorNotes: ['Dark Chocolate', 'Tobacco', 'Rubber', 'Earthy'],
     roastLevel: 'dark',
     imageUrl: '/pixel-art/robusta.png',
+    suggestedBrewMethods: ['espresso', 'drip'],
   },
 ];
 export const FLAVOR_PROFILES: FlavorProfile[] = [
@@ -83,6 +88,73 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
       { text: 'Bright, sunny, and energetic.', flavorProfileId: 'fruity' },
       { text: 'Cozy, warm, and comfortable.', flavorProfileId: 'nutty' },
       { text: 'Quiet, intense, and focused.', flavorProfileId: 'earthy' },
+    ],
+  },
+];
+export const BREW_GUIDES: BrewGuide[] = [
+  {
+    id: 'pour-over',
+    method: 'Pour Over',
+    icon: 'Filter',
+    steps: [
+      '1. Boil water and let it cool for 30s (90-96°C).',
+      '2. Place filter in dripper, rinse with hot water.',
+      '3. Add 20g of medium-fine ground coffee.',
+      '4. Start timer. Pour 60g of water to bloom for 30s.',
+      '5. Slowly pour remaining water in circles up to 320g.',
+      '6. Aim for a total brew time of 2:30 - 3:00 minutes.',
+    ],
+  },
+  {
+    id: 'french-press',
+    method: 'French Press',
+    icon: 'Coffee',
+    steps: [
+      '1. Boil water and let it cool slightly.',
+      '2. Add 30g of coarse ground coffee to the press.',
+      '3. Start timer. Add 500g of water and stir gently.',
+      '4. Place plunger on top, but do not press down.',
+      '5. Let it steep for 4 minutes.',
+      '6. Slowly press the plunger all the way down. Serve.',
+    ],
+  },
+  {
+    id: 'aeropress',
+    method: 'AeroPress',
+    icon: 'MoveDown',
+    steps: [
+      '1. Insert a filter into the cap and rinse.',
+      '2. Assemble AeroPress and place on a sturdy mug.',
+      '3. Add 17g of fine-drip ground coffee.',
+      '4. Start timer. Add water up to level 4 (220g).',
+      '5. Stir for 10 seconds.',
+      '6. Insert plunger and press gently for 20-30 seconds.',
+    ],
+  },
+  {
+    id: 'espresso',
+    method: 'Espresso',
+    icon: 'Zap',
+    steps: [
+      '1. Dose 18-20g of finely ground coffee into portafilter.',
+      '2. Distribute and tamp the grounds evenly.',
+      '3. Lock the portafilter into the machine.',
+      '4. Start the shot. Aim for a 25-30 second extraction.',
+      '5. You should yield about 36-40g of liquid espresso.',
+      '6. Enjoy immediately or use in a milk-based drink.',
+    ],
+  },
+  {
+    id: 'drip',
+    method: 'Drip Machine',
+    icon: 'Plug',
+    steps: [
+      '1. Fill the reservoir with cold, filtered water.',
+      '2. Place a paper filter in the basket.',
+      '3. Add medium ground coffee (10g per 180ml water).',
+      '4. Place the carafe on the warming plate.',
+      '5. Turn on the machine and let it brew.',
+      '6. Once finished, remove the carafe and serve.',
     ],
   },
 ];

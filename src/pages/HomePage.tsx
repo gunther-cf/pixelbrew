@@ -5,6 +5,7 @@ import { InteractiveGlobe } from '@/components/InteractiveGlobe';
 import { CoffeeDetailSheet } from '@/components/CoffeeDetailSheet';
 import { FlavorFinderQuiz } from '@/components/FlavorFinderQuiz';
 import { RecommendationView } from '@/components/RecommendationView';
+import { BrewGuidesView } from '@/components/BrewGuidesView';
 export function HomePage() {
   return (
     <AppLayout>
@@ -24,8 +25,9 @@ export function HomePage() {
         <CoffeeDetailSheet />
         <FlavorFinderQuiz />
         <RecommendationView />
+        <BrewGuidesView />
         <footer className="fixed bottom-2 right-4 text-xs text-neon-green/50 font-mono">
-          Built with ❤�� at Cloudflare
+          Built with ��️ at Cloudflare
         </footer>
       </div>
     </AppLayout>

@@ -3,7 +3,7 @@ import { Canvas, useFrame } from '@react-three/fiber';
 import { OrbitControls, Stars, Text } from '@react-three/drei';
 import * as THREE from 'three';
 import { REGIONS } from '@shared/mock-data';
-import { useAppStore } from '@/pages/HomePage';
+import { useAppStore } from '@/store/appStore';
 function Globe() {
   const meshRef = useRef<THREE.Mesh>(null!);
   useFrame(() => {

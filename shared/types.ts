@@ -18,6 +18,7 @@ export interface Coffee {
   flavorNotes: string[];
   roastLevel: RoastLevel;
   imageUrl: string;
+  suggestedBrewMethods: string[];
 }
 export interface FlavorProfile {
   id: string;
