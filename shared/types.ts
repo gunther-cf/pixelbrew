@@ -3,22 +3,31 @@ export interface ApiResponse<T = unknown> {
   data?: T;
   error?: string;
 }
-
-// Minimal real-world chat example types (shared by frontend and worker)
-export interface User {
+export type RoastLevel = 'light' | 'medium' | 'dark';
+export interface Region {
   id: string;
   name: string;
+  // x, y, z coordinates for globe placement
+  coordinates: [number, number, number];
 }
-
-export interface Chat {
+export interface Coffee {
   id: string;
-  title: string;
+  name: string;
+  regionId: string;
+  description: string;
+  flavorNotes: string[];
+  roastLevel: RoastLevel;
+  imageUrl: string;
 }
-
-export interface ChatMessage {
+// Future types for subsequent phases
+export interface FlavorProfile {
   id: string;
-  chatId: string;
-  userId: string;
-  text: string;
-  ts: number; // epoch millis
+  name: string;
+  description: string;
+}
+export interface BrewGuide {
+  id: string;
+  method: string;
+  steps: string[];
+  icon: string; // e.g., lucide-react icon name
 }
